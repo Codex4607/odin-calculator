@@ -10,6 +10,7 @@ body{
   align-items: center;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
+
 button{
   width: 60px;
   height: 60px;
@@ -42,9 +43,12 @@ button{
     inset 0 -2px 4px rgba(255,255,255,0.08);
   color:white;
   font-size: 2.5rem;
-  justify-content: flex-start;
-  align-items: flex-end;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
   padding: 20px;
+  overflow: hidden;
+  white-space: nowrap;
 
   
 }
@@ -104,4 +108,7 @@ button:active {
   background-color: rgb(165, 165, 165);
   color: rgb(28, 28, 30);
   font-size: 1rem;
+}
+#decimal{
+  font-weight: bold;
 }

@@ -117,6 +117,25 @@ for (const button of buttons){
         updateDisplay();
       }
     }
+    else if(event.target.id==="decimal"){
+      if(op!=""){
+        if(num2===""){
+          num2+="0";
+        }
+        if(!num2.includes(".")){
+        num2+=event.target.textContent;
+        updateDisplay();
+        }
+      }
+      else{
+       if(num1==""){
+        num1+="0";
+      }
+      if(!num1.includes(".")){
+        num1+=event.target.textContent;
+        updateDisplay();
+      }
+    }}
     
   })
 }
